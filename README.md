@@ -51,6 +51,8 @@ I study turbulent flow and heat transfer in porous media with pore-resolved simu
 
 **Neural networks and turbulence modelling**
 
+- D. Jalili, S. Jang, M. Jadidi, G. Giustini, A. Keshmiri and Y. Mahmoudi, *Physics-informed neural networks for heat transfer prediction in two-phase flows*, International Journal of Heat and Mass Transfer 221, 125089 (2024), [doi:10.1016/j.ijheatmasstransfer.2023.125089](https://doi.org/10.1016/j.ijheatmasstransfer.2023.125089).
+- D. Jalili, M. Jadidi, A. Keshmiri, B. Chakraborty, A. Georgoulas and Y. Mahmoudi, *Transfer learning through physics-informed neural networks for bubble growth in superheated liquid domains*, International Journal of Heat and Mass Transfer 232, 125940 (2024), [doi:10.1016/j.ijheatmasstransfer.2024.125940](https://doi.org/10.1016/j.ijheatmasstransfer.2024.125940).
 - S. Jang, M. Jadidi and Y. Mahmoudi, *Hidden field discovery of turbulent flow over porous media using physics-informed neural networks*, Physics of Fluids (2024), [doi:10.1063/5.0241362](https://doi.org/10.1063/5.0241362).
 - S. Jang, M. Jadidi, S. Rezaeiravesh, A. Revell and Y. Mahmoudi, *Physics-informed neural network for turbulent flow reconstruction in composite porous-fluid systems*, Machine Learning: Science and Technology (2024), [doi:10.1088/2632-2153/ad63f4](https://doi.org/10.1088/2632-2153/ad63f4).
 - A. Man, M. Jadidi, A. Keshmiri, H. Yin and Y. Mahmoudi, *Non-unique machine learning mapping in data-driven Reynolds-averaged turbulence models*, Physics of Fluids (2024), [doi:10.1063/5.0220444](https://doi.org/10.1063/5.0220444).
@@ -62,6 +64,9 @@ I study turbulent flow and heat transfer in porous media with pore-resolved simu
 - M. A. Neshat and M. Jadidi, *RANS-Informed Synthetic-Eddy Inflow for LES over Isolated Hills: Accuracy Across Hill Steepness and Computational Savings*, Advances in Wind Engineering (2026), [doi:10.1016/j.awe.2026.100173](https://doi.org/10.1016/j.awe.2026.100173).
 - H. Khaliliparam, M. Jadidi, S. Wongwises and Y. Mahmoudi, *Spatiotemporal coupling of wall heat-flux mechanisms and melting–interface dynamics in a phase change material*, International Journal of Heat and Mass Transfer (2026), [doi:10.1016/j.ijheatmasstransfer.2026.128903](https://doi.org/10.1016/j.ijheatmasstransfer.2026.128903).
 - M. Saadatbakhsh and M. Jadidi, *Turbulent flow and heat transfer of superhydrophobic cylinders with measured slip length*, Physics of Fluids (2025), [doi:10.1063/5.0249945](https://doi.org/10.1063/5.0249945).
+- M. Jadidi, F. Bazdidi-Tehrani and M. Kiamansouri, *Scale-adaptive simulation of unsteady flow and dispersion around a model building: spectral and POD analyses*, Journal of Building Performance Simulation 11(2), 241–260 (2018), [doi:10.1080/19401493.2017.1326165](https://doi.org/10.1080/19401493.2017.1326165).
+- M. Jadidi, F. Bazdidi-Tehrani and M. Kiamansouri, *Embedded large eddy simulation approach for pollutant dispersion around a model building in atmospheric boundary layer*, Environmental Fluid Mechanics 16(3), 575–601 (2016), [doi:10.1007/s10652-016-9444-5](https://doi.org/10.1007/s10652-016-9444-5).
+- F. Bazdidi-Tehrani, A. Ghafouri and M. Jadidi, *Grid resolution assessment in large eddy simulation of dispersion around an isolated cubic building*, Journal of Wind Engineering and Industrial Aerodynamics 121, 1–15 (2013), [doi:10.1016/j.jweia.2013.07.003](https://doi.org/10.1016/j.jweia.2013.07.003).
 
 The full list is on [Google Scholar](https://scholar.google.com/citations?user=87MNqd8AAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5104-1505).
 
