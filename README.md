@@ -9,6 +9,7 @@ I study turbulent flow and heat transfer in porous media with pore-resolved simu
 [![University of Bristol](https://img.shields.io/badge/University%20of%20Bristol-profile-b01c2e.svg)](https://www.bristol.ac.uk/people/person/Mohammad-Jadidi-7c6000c4-4ac6-4f01-bd57-fe48f74a3adc/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0a66c2.svg)](https://www.linkedin.com/in/mohammad-jadidi-03ab8399/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-datasets-ffcc4d.svg)](https://huggingface.co/m-jadidi)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-profile-00ccbb.svg)](https://www.researchgate.net/profile/Mohammad-Jadidi)
 
 ![Unit cells of six lattices based on triply periodic minimal surfaces](banner.png)
 
