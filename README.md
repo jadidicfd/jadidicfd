@@ -69,6 +69,14 @@ I study turbulent flow and heat transfer in porous media with pore-resolved simu
 - M. Jadidi, F. Bazdidi-Tehrani and M. Kiamansouri, *Embedded large eddy simulation approach for pollutant dispersion around a model building in atmospheric boundary layer*, Environmental Fluid Mechanics 16(3), 575–601 (2016), [doi:10.1007/s10652-016-9444-5](https://doi.org/10.1007/s10652-016-9444-5).
 - F. Bazdidi-Tehrani, A. Ghafouri and M. Jadidi, *Grid resolution assessment in large eddy simulation of dispersion around an isolated cubic building*, Journal of Wind Engineering and Industrial Aerodynamics 121, 1–15 (2013), [doi:10.1016/j.jweia.2013.07.003](https://doi.org/10.1016/j.jweia.2013.07.003).
 
+**Conference papers, Air Pollution 2026**
+
+- N. A. Abu Bakar, C. Nicolai, N. Taouil, D. H. Lim, M. Jadidi and M. Azarpeyvand, *Wind tunnel characterisation of the indoor dispersion from an outdoor point-source pollutant*, WIT Transactions on Ecology and the Environment 266, 171–182 (2026), [doi:10.2495/air260141](https://doi.org/10.2495/air260141).
+- M. Almeida, M. Jadidi and M. Azarpeyvand, *PIV-validated large eddy simulation of upstream roughness effects on flow around a cubical building*, WIT Transactions on Ecology and the Environment 266, 209–220 (2026), [doi:10.2495/air260171](https://doi.org/10.2495/air260171).
+- M. Jadidi and M. Azarpeyvand, *Physics-informed neural networks for thermal modelling in urban street canyons*, WIT Transactions on Ecology and the Environment 266, 221–233 (2026), [doi:10.2495/air260181](https://doi.org/10.2495/air260181).
+- R. Nodder, M. Jadidi and M. Azarpeyvand, *Data augmented physics-informed neural networks for turbulent flow modelling in urban street canyons*, WIT Transactions on Ecology and the Environment 266, 235–247 (2026), [doi:10.2495/air260191](https://doi.org/10.2495/air260191).
+- N. Taouil, D. H. Lim, M. Jadidi and M. Azarpeyvand, *Impact of urban terrain topography on airflow and pollutant dispersion*, WIT Transactions on Ecology and the Environment 266, 159–170 (2026), [doi:10.2495/air260131](https://doi.org/10.2495/air260131).
+
 The full list is on [Google Scholar](https://scholar.google.com/citations?user=87MNqd8AAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5104-1505).
 
 ## Contact
